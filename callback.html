@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>Oura authorization</title>
+  </head>
+  <body>
+    <p>Completing Oura authorization…</p>
+    <script>
+      const callback = new URL("https://114.55.90.11.sslip.io/oura/callback");
+      callback.search = window.location.search;
+      window.location.replace(callback.toString());
+    </script>
+    <noscript>JavaScript is required to complete authorization.</noscript>
+  </body>
+</html>
